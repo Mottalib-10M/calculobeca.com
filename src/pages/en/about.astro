@@ -12,9 +12,8 @@ const description = 'Cálculo Beca is published by Radif Partners: free calculat
 const s = (k: string, t: string) => srcLink(k, lang, t);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header slot="bandeau"><h1 class="text-[1.7rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">About Cálculo Beca and its publisher</h1><div class="mt-1 text-xs font-medium uppercase tracking-wide text-navy-500">Independent site: not the Ministry of Education, handles no applications</div></header>
   <article class="prose prose-slate max-w-none">
-    <h1>About Cálculo Beca and its publisher</h1>
-    <div class="not-prose text-xs font-medium uppercase tracking-wide text-navy-500">Independent site: not the Ministry of Education, handles no applications</div>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why it exists</h2>
     <p>Finding out whether you qualify means crossing a threshold table by household size, a list of deductions, wealth limits with cadastral coefficients and an academic requirement that differs by field. The pages going round copy the table, sometimes with typos or as an image, and do not do the sum. The Ministry's official simulator only covers the variable part. Here the full sum of fixed amounts takes a minute, with the article next to every figure, and what cannot be forecast is stated plainly.</p>

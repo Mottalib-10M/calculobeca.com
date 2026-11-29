@@ -6,8 +6,8 @@ import { displayDate } from '../../lib/format';
 const lang = 'es';
 ---
 <PageLayout title={`Política editorial de ${SITE_NAMES[lang]}: fuentes y erratas`} description="Qué textos usa Cálculo Beca, en qué orden pesan, cómo se prueban las calculadoras, cada cuánto se revisan y cómo se corrige un error en una cifra de la beca general." lang={lang} noindex={true} breadcrumbs={[{ label: 'Política editorial' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-[1.7rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Política editorial</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Política editorial</h1>
     <p>Una cifra de beca mal copiada puede hacer que alguien no pida una ayuda a la que tenía derecho. Esta página dice de dónde sale cada dato y qué pasa cuando fallamos.</p>
     <h2>Responsable</h2><p>{AUTHOR_NAME} responde del contenido y de las calculadoras. Contacto: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Fuentes, por orden</h2>

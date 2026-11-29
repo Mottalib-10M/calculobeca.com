@@ -7,8 +7,8 @@ const lang = 'es';
 const description = 'Escríbenos si una cifra, un umbral o una fecha de la beca parece mal leída, o si quieres insertar el simulador. No tramitamos solicitudes ni vemos expedientes.';
 ---
 <PageLayout title={`Contacto de ${SITE_NAMES[lang]}: avisar de un error`} description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contacto', description, path: route('contact', lang), lang })]} breadcrumbs={[{ label: 'Contacto' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-[1.7rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Contacto</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contacto</h1>
     <p>Correo: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Un error en una cifra o un caso mal resuelto</h2>
     <p>Dinos la página, el dato que escribiste y lo que esperabas, y si puedes el artículo del Real Decreto o de la convocatoria que lo respalda. Lo comprobamos en el BOE antes de cambiar nada.</p>
