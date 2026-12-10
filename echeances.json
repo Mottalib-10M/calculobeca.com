@@ -1,0 +1,12 @@
+[
+  {"page": "/es/", "chiffre": "Umbrales y cuantías de la beca 2027-2028 (FAQ « ¿Cuáles serán los umbrales y las cuantías de la beca 2027-2028? »)", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE (https://www.boe.es)", "relireLe": "2027-02-15"},
+  {"page": "/en/", "chiffre": "2027-2028 thresholds and amounts (FAQ)", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
+  {"page": "/es/calendario/", "chiffre": "Fecha de apertura del plazo de la beca 2027-2028", "source": "Convocatoria general 2027-2028, extracto en el BOE y BDNS", "relireLe": "2027-02-15"},
+  {"page": "/en/calendar/", "chiffre": "Opening date of the 2027-2028 application window", "source": "Convocatoria general 2027-2028, extracto en el BOE y BDNS", "relireLe": "2027-02-15"},
+  {"page": "/es/calendario/", "chiffre": "Solicitud tardía posible hasta el 31 de diciembre de 2026 (frase en presente, src/content/guides/calendario.ts : pasarla al pasado y reconstruir el sitio)", "source": "Resolución de 23 de marzo de 2026, art. 48.2 (BDNS 894743)", "relireLe": "2027-01-02"},
+  {"page": "/en/calendar/", "chiffre": "Late application possible until 31 December 2026 (present tense, src/content/guides/calendario.ts: move to past tense and rebuild)", "source": "Resolución de 23 de marzo de 2026, art. 48.2 (BDNS 894743)", "relireLe": "2027-01-02"},
+  {"page": "/es/master/", "chiffre": "Cifras 2027-2028 anunciadas como pendientes", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
+  {"page": "/en/masters-degree/", "chiffre": "2027-2028 figures announced as pending", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
+  {"page": "/es/bachillerato-fp/", "chiffre": "Cifras 2027-2028 anunciadas como pendientes", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
+  {"page": "/en/upper-secondary-and-vet/", "chiffre": "2027-2028 figures announced as pending", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"}
+]

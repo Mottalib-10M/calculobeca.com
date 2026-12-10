@@ -9,7 +9,6 @@ import { formatMoney, formatNumber, formatDecimal, displayDate, type Lang } from
 import * as B from './engine/beca';
 import * as F from './engine/fechas';
 import P from '../data/params-2026.json';
-import { LAST_UPDATED } from '../data/site-config';
 
 export type Args = Record<string, number | string>;
 const T = (l: Lang, es: string, en: string) => (l === 'es' ? es : en);
@@ -578,9 +577,9 @@ function calendarioSpec(l: Lang): ToolSpec {
   return {
     exemple: false,
     inputs: [
-      { id: 'dia', label: T(l, 'Día de hoy (ya puesto: cámbialo para ver otra fecha)', 'Today (already filled in: change it to see another date)'), def: Number(LAST_UPDATED.slice(8, 10)), max: 31, hoy: 'dia', wide: true },
-      { kind: 'select', id: 'mes', hoy: 'mes', label: T(l, 'Mes', 'Month'), def: String(Number(LAST_UPDATED.slice(5, 7))), options: Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1), label: new Date(Date.UTC(2026, i, 15)).toLocaleDateString(l === 'es' ? 'es-ES' : 'en-GB', { month: 'long', timeZone: 'UTC' }) })) },
-      { id: 'anio', label: T(l, 'Año', 'Year'), def: Number(LAST_UPDATED.slice(0, 4)), max: 2030, hoy: 'anio' },
+      { id: 'dia', label: T(l, 'Día de hoy (ya puesto: cámbialo para ver otra fecha)', 'Today (already filled in: change it to see another date)'), def: Number(__BUILD_DAY__.slice(8, 10)), max: 31, hoy: 'dia', wide: true },
+      { kind: 'select', id: 'mes', hoy: 'mes', label: T(l, 'Mes', 'Month'), def: String(Number(__BUILD_DAY__.slice(5, 7))), options: Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1), label: new Date(Date.UTC(2026, i, 15)).toLocaleDateString(l === 'es' ? 'es-ES' : 'en-GB', { month: 'long', timeZone: 'UTC' }) })) },
+      { id: 'anio', label: T(l, 'Año', 'Year'), def: Number(__BUILD_DAY__.slice(0, 4)), max: 2030, hoy: 'anio' },
     ],
     run: (v) => {
       const hoy = F.fecha(n(v, 'dia'), Number(s(v, 'mes')), n(v, 'anio'));

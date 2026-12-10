@@ -12,7 +12,10 @@ export const CURRENCY = 'EUR';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-08';
+/** Date du dernier changement du contenu, tirée de git par scripts/date-maj.mjs (MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
+/** Première mise en ligne : ne bouge plus (datePublished). */
+export const DATE_PUBLISHED = '2026-11-08';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"es": "Editor de calculadoras independientes sobre la beca general del Estado: umbrales de renta y patrimonio, cuantías fijas, requisitos académicos y calendario de cada convocatoria", "en": "Publisher of independent calculators on Spain's general state study grant: income and wealth thresholds, fixed amounts, academic requirements and each call's calendar"};
 export const AUTHOR_DESC: Record<string, string> = {"es": "Radif Partners es un editor independiente. Para Cálculo Beca lee en el BOE el Real Decreto 179/2026 de umbrales y cuantías, el Real Decreto 1721/2007 consolidado y la convocatoria general del curso 2026-2027, y convierte sus tablas en calculadoras que funcionan solo en tu navegador. No es el Ministerio de Educación, no gestiona solicitudes y no concede becas.", "en": "Radif Partners is an independent publisher. For Cálculo Beca it reads, in Spain's Official Gazette (BOE), Royal Decree 179/2026 on thresholds and amounts, the consolidated Royal Decree 1721/2007 and the 2026-2027 general call, and turns their tables into calculators that run only in your browser. It is not the Ministry of Education, handles no applications and awards no grants."};

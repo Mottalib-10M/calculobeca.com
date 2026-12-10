@@ -13,7 +13,6 @@ import { route, hasRoute, type Locale } from '../i18n/routes';
 import { GROUPS } from '../i18n/nav';
 import { t } from '../i18n/ui';
 import { sourceList } from '../lib/helpers';
-import { LAST_UPDATED } from '../data/site-config';
 import { GUIDES } from '../lib/pages';
 import { HITOS, quienTxt } from '../lib/tool-specs';
 import { displayDate } from '../lib/format';
@@ -71,7 +70,7 @@ const fecha = (iso: string) => displayDate(iso, lang === 'es' ? 'es-ES' : 'en-GB
     <h2 class="text-2xl font-bold text-navy-900">{x.datesTitle}</h2>
     <p class="mt-1 text-sm text-navy-600">{x.datesNote}</p>
     <ul class="mt-4 border-l-2 border-navy-200 pl-5">
-      {HITOS.map((m) => <li class="relative mb-3"><span class="absolute -left-[1.6rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500" aria-hidden="true"></span><time datetime={m.iso} class="tabular-nums text-sm font-semibold text-navy-900">{m.iso < LAST_UPDATED ? '✓ ' : ''}{fecha(m.iso)}</time><span class="block text-sm text-navy-700">{lang === 'es' ? m.es : m.en}</span><span class="block text-xs text-navy-600">{quienTxt(m.quien, lang)}</span></li>)}
+      {HITOS.map((m) => <li class="relative mb-3"><span class="absolute -left-[1.6rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500" aria-hidden="true"></span><time datetime={m.iso} class="tabular-nums text-sm font-semibold text-navy-900">{m.iso < __BUILD_DAY__ ? '✓ ' : ''}{fecha(m.iso)}</time><span class="block text-sm text-navy-700">{lang === 'es' ? m.es : m.en}</span><span class="block text-xs text-navy-600">{quienTxt(m.quien, lang)}</span></li>)}
     </ul>
     <p class="text-sm"><a href={route('calendario', lang)} class="font-medium text-accent-700 underline">{L('Calendario y qué toca ahora', 'Calendar and what comes next')}</a></p>
   </section>
