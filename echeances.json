@@ -8,5 +8,8 @@
   {"page": "/es/master/", "chiffre": "Cifras 2027-2028 anunciadas como pendientes", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
   {"page": "/en/masters-degree/", "chiffre": "2027-2028 figures announced as pending", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
   {"page": "/es/bachillerato-fp/", "chiffre": "Cifras 2027-2028 anunciadas como pendientes", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
-  {"page": "/en/upper-secondary-and-vet/", "chiffre": "2027-2028 figures announced as pending", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"}
+  {"page": "/en/upper-secondary-and-vet/", "chiffre": "2027-2028 figures announced as pending", "source": "Real decreto de umbrales y cuantías 2027-2028, BOE", "relireLe": "2027-02-15"},
+  {"page": "/es/cuando-ingresan-la-beca/", "chiffre": "Resolución de la cuantía variable 2026-2027 (seis meses desde que el Ministerio tiene los datos, art. 52.6) : passer « llega en 2027 » au passé une fois publiée", "source": "Ministerio de Educación, resolución definitiva de la convocatoria 2026-2027 (web del Ministerio, art. 52.7)", "relireLe": "2027-04-15"},
+  {"page": "/en/when-is-the-beca-paid/", "chiffre": "2026-2027 variable-amount decision (six months from the Ministry having the data, art. 52.6)", "source": "Ministerio de Educación, resolución definitiva 2026-2027", "relireLe": "2027-04-15"},
+  {"page": "/es/cuando-ingresan-la-beca/", "chiffre": "Calendario de ingreso de la beca 2027-2028 (nueva convocatoria)", "source": "Convocatoria general 2027-2028, BDNS y BOE", "relireLe": "2027-02-15"}
 ]

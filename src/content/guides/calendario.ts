@@ -40,7 +40,8 @@ export default defineGuide({
 <li>El Ministerio concede las piezas fijas por tandas y las paga en la cuenta a tu nombre.</li>
 <li>Más tarde llega el extra de final de curso, en otro pago.</li>
 </ol>
-<p>Todo llega a «Mis notificaciones», en la ${h.src('sede', 'sede electrónica del Ministerio')}: si no abres una notificación, el plazo corre igual. Si te piden papeles o proponen denegarla, calcula tu plazo para responder en ${h.a('denegada', 'beca denegada')}.</p>`,
+<p>Todo llega a «Mis notificaciones», en la ${h.src('sede', 'sede electrónica del Ministerio')}: si no abres una notificación, el plazo corre igual. Si te piden papeles o proponen denegarla, calcula tu plazo para responder en ${h.a('denegada', 'beca denegada')}.</p>
+<p>Qué se ingresa primero, qué después y cómo comprobarlo: ${h.a('ingreso', 'cuándo ingresan la beca MEC 2026-2027')}.</p>`,
   },
 
   en: {
@@ -71,6 +72,7 @@ export default defineGuide({
 </ol>
 <p>Everything is notified on the ${h.src('sede', 'Ministry\'s e-office')}. If you receive a request for documents or a proposed refusal, count the deadline with the ${h.a('denegada', 'refused grant')} calculator. On when the variable part is paid, see ${h.a('variable', 'the variable amount')}.</p>
 <h3>Notices</h3>
-<p>Every step arrives through the e-office: requests for documents, proposed refusals, awards and the variable amount. An email alert comes first. If you do not open the notice, the deadline runs anyway, so check «Mis notificaciones» every few weeks while the application is open. The 15 July date is internal: it is when selection bodies report personal and family checks to the Ministry, not a deadline for you.</p>`,
+<p>Every step arrives through the e-office: requests for documents, proposed refusals, awards and the variable amount. An email alert comes first. If you do not open the notice, the deadline runs anyway, so check «Mis notificaciones» every few weeks while the application is open. The 15 July date is internal: it is when selection bodies report personal and family checks to the Ministry, not a deadline for you.</p>
+<p>What is paid first, what comes later and how to check it: ${h.a('ingreso', 'when the beca MEC 2026-2027 is paid')}.</p>`,
   },
 });
